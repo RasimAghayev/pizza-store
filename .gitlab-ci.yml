@@ -1,3 +1,1 @@
-stages: [test]
-hello:
-  script: - echo hello
+c3RhZ2VzOgogIC0gdmFsaWRhdGUKCnZhbGlkYXRlOgogIHN0YWdlOiB2YWxpZGF0ZQogIHNjcmlwdDoKICAgIC0gZWNobyAib2siCg==
