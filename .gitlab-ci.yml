@@ -13,9 +13,6 @@ install-frontend:
   working-directory: frontend
   script:
     - npm install
-  artifacts:
-    paths:
-      - frontend/node_modules/
 
 build-frontend:
   stage: build
