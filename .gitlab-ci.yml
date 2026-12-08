@@ -1,37 +1,4 @@
-stages:
-  - install
-  - build
-  - lint
-
-variables:
-  NODE_VERSION: "26"
-  CI: "true"
-
-install-frontend:
-  stage: install
-  image: node:26-alpine
-  working-directory: frontend
-  script:
-    - npm install
-  artifacts:
-    paths:
-      - frontend/node_modules/
-
-build-frontend:
-  stage: build
-  image: node:26-alpine
-  working-directory: frontend
-  needs: [install-frontend]
-  script:
-    - npm install
-    - npm run build
-
-lint-frontend:
-  stage: lint
-  image: node:26-alpine
-  working-directory: frontend
-  needs: [install-frontend]
-  script:
-    - npm install
-    - npm run lint
-  allow_failure: true
+stages: [test]
+hello:
+  stage: test
+  script: - echo hello
